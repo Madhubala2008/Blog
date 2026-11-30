@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore | INKORA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">✦ INKORA</a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html" class="active">Explore</a>
+            <a href="create-blog.html">Write</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="create-blog.html" class="signup-btn">+ Create Blog</a>
+            <button id="logoutBtn" class="login-btn">Logout</button>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="dashboard-hero">
+            <span class="hero-tag">✦ THE INKORA COMMUNITY</span>
+            <h1>Explore <span>ideas.</span></h1>
+            <p>Discover stories, perspectives and inspiration from creative minds.</p>
+            <a href="create-blog.html" class="primary-btn">Write a Story ✎</a>
+        </section>
+
+        <section class="explore-section">
+            <div class="explore-header">
+                <div>
+                    <h2>Discover stories</h2>
+                    <p>Find something that sparks your curiosity.</p>
+                </div>
+            </div>
+
+            <div class="search-box">
+                <input type="search" id="searchInput" placeholder="Search blogs by title or author...">
+            </div>
+
+            <div class="filter-buttons" id="filterButtons">
+                <button class="filter-btn active" data-category="All">All</button>
+                <button class="filter-btn" data-category="Technology">Technology</button>
+                <button class="filter-btn" data-category="Lifestyle">Lifestyle</button>
+                <button class="filter-btn" data-category="Creativity">Creativity</button>
+                <button class="filter-btn" data-category="Learning">Learning</button>
+                <button class="filter-btn" data-category="Travel">Travel</button>
+            </div>
+
+            <div class="blog-grid" id="blogGrid"></div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">✦ INKORA</a>
+        <p>Write. Create. Inspire.</p>
+        <p class="copyright">© 2026 INKORA</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

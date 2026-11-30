@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Blog | INKORA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">✦ INKORA</a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Explore</a>
+            <a href="create-blog.html" class="active">Write</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="dashboard.html" class="secondary-btn">← Dashboard</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <main class="editor-container">
+
+        <div class="editor-heading">
+            <span class="hero-tag">✦ CREATIVE STUDIO</span>
+            <h1>Create your <span>story.</span></h1>
+            <p>Your thoughts, your words, your world.</p>
+        </div>
+
+        <div class="editor-card">
+            <form id="blogForm">
+
+                <label for="blogTitle">Blog Title</label>
+                <input type="text" id="blogTitle"
+                       placeholder="Give your story a beautiful title..."
+                       maxlength="120" required>
+
+                <label for="blogCategory">Category</label>
+                <select id="blogCategory" required>
+                    <option value="">Select a category</option>
+                    <option value="Technology">Technology</option>
+                    <option value="Lifestyle">Lifestyle</option>
+                    <option value="Creativity">Creativity</option>
+                    <option value="Learning">Learning</option>
+                    <option value="Travel">Travel</option>
+                </select>
+
+                <label for="blogContent">Your Story</label>
+                <textarea id="blogContent"
+                          placeholder="Start writing your thoughts here..."
+                          rows="12" required></textarea>
+
+                <div class="editor-actions">
+                    <a href="dashboard.html" class="secondary-btn">Cancel</a>
+                    <button type="submit" class="primary-btn">Publish Story ✦</button>
+                </div>
+
+                <p id="blogMessage" class="form-message"></p>
+            </form>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">✦ INKORA</a>
+        <p>Write. Create. Inspire.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
